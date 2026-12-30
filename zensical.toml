@@ -13,6 +13,7 @@ site_name = "Hangar47"
 nav = [
   { "Get started" = "index.md" },
   { "Markdown in 5min" = "markdown.md" },
+  { "ESC Drone Design" = "ESC.md"},
 ]
 
 # extra_css = ["stylesheets/extra.css"]
