@@ -43,32 +43,23 @@ DRV8300DRGE (3-PHASE HALF BRIDGE GATE DRIVE)
 - Cgvdd > 10*C_bst = 10*100nF = 1uF
 
 ## Circuit Design
-### SWITCHING MOSFETS
+## SWITCHING MOSFETS
 
-> tHIS IS A BLOCK QUOTE
+> The following image shows the mosfet overshoot characteristics by modeling the transient respose. 
+The rise and fall time is dictated by the DRV8300DRGE driver. 
+For both the high and low gate drivers the rise time is 10ns(min) and the fall time is 5ns(min).
+The internal gate resistance is 5.5ohms. The Ciss gate capacitance is 1140pF. 
+The internal drive resistance is 1.5 ohms. 
 
-- [ ]
-
----
-
-| PIN NUMBER |               | BEMF SENSING | PWM CONTROLL |
-|------------|---------------|--------------|--------------|
-|     1      | NC (OSC32_IN) |              |              |
-|     1      | NC (OSC32_IN) |              |              |
-
-```
-The following image shows the mosfet overshoot characteristics by modeling the transient respose. The rise and fall time is dictated by the DRV8300DRGE driver. For both the high and low gate drivers the rise time is 10ns(min) and the fall time is 5ns(min).The internal gate resistance is 5.5ohms. The Ciss gate capacitance is 1140pF. The internal drive resistance is 1.5 ohms. 
-```
 [Learn EMC Calculator Website](https://learnemc.com/ext/calculators/inductance/pul-ntraceplane.html)
-```
-The 30nH inducatance is the maximum trace inductance based on the folling calculations: 
-6mil W, 39mil H (FR$ ur=1) = 80uH/m
-35mm L (estimation based on other projects) = 28nH
-Via (10mil hole, 20 mil pad, 20mil opening) = 1.33nH
-Inductance = via inductance + trace inductance ~ 30nH
-```
-![LTSpice mosfet overshoot simulation](images\MOSFET_OVERSHOOT.png)
+> The 30nH inducatance is the maximum trace inductance based on the folling calculations:  
+> 6mil W, 39mil H (FR$ ur=1) = 80uH/m
+> 35mm L (estimation based on other projects) = 28nH
+> Via (10mil hole, 20 mil pad, 20mil opening) = 1.33nH
+> Inductance = via inductance + trace inductance ~ 30nH
 
+![LTSpice mosfet overshoot simulation](images\MOSFET_OVERSHOOT.png)
+---
 ### 3 PHASE DRIVER
 
 ---

@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
       <url>
-        <loc>https://www.example.com/</loc>
+        <loc>https://jonahkcarr.github.io/Hangar47/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/markdown/</loc>
+        <loc>https://jonahkcarr.github.io/Hangar47/ESC/</loc>
+      </url>
+      <url>
+        <loc>https://jonahkcarr.github.io/Hangar47/markdown/</loc>
       </url>
 </urlset>
